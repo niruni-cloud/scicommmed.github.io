@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>วท.ม. วิทยาการวิจัยและเวชศาสตร์ชุมชน | คณะแพทยศาสตร์ มหาวิทยาลัยมหาสารคาม</title>
+<meta name="description" content="หลักสูตรวิทยาศาสตรมหาบัณฑิต สาขาวิชาวิทยาการวิจัยและเวชศาสตร์ชุมชน คณะแพทยศาสตร์ มหาวิทยาลัยมหาสารคาม — 36 หน่วยกิต 2 ปี เรียนออนไลน์และในชั้นเรียน เน้นระเบียบวิธีวิจัย ชีวสถิติ ระบาดวิทยา และนวัตกรรมสุขภาพชุมชน">
+
+<!-- ============================================================
+     แก้ URL 2 บรรทัดล่างนี้ให้เป็นที่อยู่จริงของเว็บ หลัง deploy
+     เช่น https://ชื่อผู้ใช้.github.io/ชื่อ-repo/
+     ============================================================ -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://USERNAME.github.io/REPO/">
+<meta property="og:title" content="วท.ม. วิทยาการวิจัยและเวชศาสตร์ชุมชน — คณะแพทยศาสตร์ มมส.">
+<meta property="og:description" content="ปริญญาโท 36 หน่วยกิต เน้นวิจัยและนวัตกรรมสุขภาพชุมชน ระบาดวิทยา ชีวสถิติ เรียนออนไลน์ควบชั้นเรียน">
+<meta property="og:locale" content="th_TH">
+<meta name="theme-color" content="#14392A">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ── โทเคนสี: เขียวคณะแพทยศาสตร์ + เหลือง-เทา มหาวิทยาลัยมหาสารคาม ── */
+:root{
+  --ink:#101A14;
+  --forest:#14392A;
+  --moss:#2E6B4E;
+  --sage:#6E8F7C;
+  --gold:#C98F14;
+  --gold-soft:#F2DFA8;
+  --stone:#DCDDD6;
+  --paper:#F3F4EF;
+  --white:#FFFFFF;
+  --rule:rgba(16,26,20,.14);
+
+  --display:"Noto Serif Thai",Georgia,serif;
+  --body:"IBM Plex Sans Thai","Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+
+  --wrap:1140px;
+  --gut:clamp(20px,5vw,64px);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:17px;line-height:1.72;
+  font-weight:400;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:var(--gut)}
+
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;line-height:1.35;margin:0;letter-spacing:-.005em}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--moss);font-weight:500;
+  display:flex;align-items:center;gap:12px;margin-bottom:18px;
+}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+
+.sect-h{font-size:clamp(26px,3.6vw,40px);max-width:22ch;margin-bottom:14px}
+.sect-lead{max-width:60ch;color:#3A4740;margin-bottom:42px}
+
+/* ── แถบสถานะร่างหลักสูตร ── */
+.draft{
+  background:var(--forest);color:#DDE6E0;font-size:13.5px;
+  padding:9px 0;position:relative;z-index:60;
+}
+.draft .wrap{display:flex;gap:12px;align-items:center;justify-content:center;text-align:center;flex-wrap:wrap}
+.draft b{color:var(--gold-soft);font-weight:600}
+
+/* ── หัวเว็บ ── */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(243,244,239,.93);
+  backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid var(--rule);
+}
+.bar{display:flex;align-items:center;gap:20px;height:66px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-inline-end:auto;min-width:0}
+.seal{
+  width:36px;height:36px;flex:none;border-radius:50%;
+  background:var(--forest);color:var(--gold-soft);
+  display:grid;place-items:center;font-family:var(--mono);font-size:11px;font-weight:500;
+}
+.brand-t{font-family:var(--display);font-weight:600;font-size:15px;line-height:1.25}
+.brand-s{font-size:11.5px;color:#5A6960;letter-spacing:.02em}
+nav.main{display:flex;gap:26px}
+nav.main a{
+  text-decoration:none;font-size:14.5px;font-weight:500;color:#3A4740;
+  padding:4px 0;border-bottom:2px solid transparent;white-space:nowrap;
+}
+nav.main a:hover{color:var(--forest);border-bottom-color:var(--gold)}
+.burger{display:none;background:none;border:1px solid var(--rule);border-radius:6px;
+  width:40px;height:38px;cursor:pointer;color:var(--ink);font-size:17px;line-height:1}
+
+/* ── ปุ่ม ── */
+.btn{
+  display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+  font-family:var(--body);font-size:15.5px;font-weight:600;
+  padding:13px 26px;border-radius:2px;border:1.5px solid var(--forest);
+  transition:transform .16s ease,background .16s ease,color .16s ease;
+}
+.btn-fill{background:var(--forest);color:var(--paper)}
+.btn-fill:hover{background:var(--ink);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--forest)}
+.btn-line:hover{background:var(--forest);color:var(--paper);transform:translateY(-2px)}
+
+/* ── HERO ── */
+.hero{padding:clamp(56px,9vw,104px) 0 clamp(44px,6vw,72px);position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset-inline-end:-12%;top:-18%;
+  width:min(620px,72vw);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(46,107,78,.13),transparent 66%);pointer-events:none;
+}
+.hero-code{
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--moss);
+  margin-bottom:26px;
+}
+.hero h1{font-size:clamp(32px,5.6vw,60px);max-width:17ch;line-height:1.22;margin-bottom:10px}
+.hero h1 em{font-style:normal;color:var(--moss)}
+.hero-en{
+  font-family:var(--mono);font-size:clamp(12.5px,1.5vw,15px);color:#5A6960;
+  letter-spacing:.02em;max-width:46ch;margin-bottom:30px;line-height:1.6;
+}
+.philosophy{
+  font-family:var(--display);font-weight:500;font-size:clamp(18px,2.3vw,23px);
+  line-height:1.62;max-width:34ch;color:var(--forest);
+  border-inline-start:3px solid var(--gold);padding-inline-start:22px;margin-bottom:36px;
+}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+
+/* ── ลายเซ็นของหน้า: แผงนับหน่วยกิต 36 ขีด ── */
+.ledger{border-top:1px solid var(--rule);padding-top:30px}
+.ledger-head{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;flex-wrap:wrap;margin-bottom:20px}
+.ledger-title{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#5A6960}
+.toggle{display:flex;border:1.5px solid var(--forest);border-radius:2px;overflow:hidden}
+.toggle button{
+  font-family:var(--body);font-size:14px;font-weight:600;padding:9px 20px;
+  background:transparent;color:var(--forest);border:0;cursor:pointer;transition:background .15s,color .15s;
+}
+.toggle button[aria-pressed="true"]{background:var(--forest);color:var(--paper)}
+.ticks{display:flex;gap:4px;align-items:flex-end;height:76px;margin-bottom:18px}
+.tick{
+  flex:1;min-width:3px;border-radius:1px;background:var(--stone);
+  transition:height .55s cubic-bezier(.22,1,.36,1),background .35s ease;
+}
+.tick.core{background:var(--forest);height:100%}
+.tick.elec{background:var(--moss);height:74%}
+.tick.thesis{background:var(--gold);height:50%}
+.legend{display:flex;gap:26px;flex-wrap:wrap;font-size:14px}
+.legend span{display:flex;align-items:center;gap:9px;color:#3A4740}
+.chip{width:13px;height:13px;flex:none;border-radius:1px}
+.legend b{font-family:var(--mono);font-weight:500;color:var(--ink)}
+
+/* ── แถบสถิติ ── */
+.stats{border-block:1px solid var(--rule);background:var(--white)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 26px;border-inline-start:1px solid var(--rule)}
+.stat:first-child{border-inline-start:0;padding-inline-start:0}
+.stat b{display:block;font-family:var(--display);font-size:clamp(28px,3.6vw,40px);color:var(--forest);line-height:1.1}
+.stat small{font-size:13.5px;color:#5A6960;display:block;margin-top:6px}
+
+section{padding:clamp(58px,8vw,96px) 0}
+.alt{background:var(--white);border-block:1px solid var(--rule)}
+
+/* ── การ์ดจุดเด่น ── */
+.grid3{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.feat{background:var(--paper);padding:32px 28px}
+.alt .feat{background:var(--white)}
+.feat-n{font-family:var(--mono);font-size:12px;color:var(--gold);letter-spacing:.14em;margin-bottom:14px}
+.feat h3{font-size:19px;margin-bottom:10px}
+.feat p{font-size:15.5px;color:#3A4740;margin:0}
+
+/* ── PLO ── */
+.plos{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+@media(min-width:820px){.plos{grid-template-columns:1fr 1fr}}
+.plo{background:var(--white);padding:28px;display:flex;gap:20px}
+.plo-k{
+  font-family:var(--mono);font-size:12px;font-weight:500;color:var(--paper);
+  background:var(--forest);width:52px;height:26px;flex:none;
+  display:grid;place-items:center;letter-spacing:.06em;
+}
+.plo p{font-size:15.5px;color:#28332C;margin:0}
+
+/* ── ตารางแผน ก1 / ก2 ── */
+.plans{display:grid;gap:22px}
+@media(min-width:880px){.plans{grid-template-columns:1fr 1fr}}
+.plan{background:var(--white);border:1px solid var(--rule);padding:34px 30px;position:relative}
+.plan::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:var(--gold)}
+.plan.b::before{background:var(--moss)}
+.plan h3{font-size:23px;margin-bottom:4px}
+.plan .tag{font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--moss);margin-bottom:18px}
+.plan ul{list-style:none;padding:0;margin:0 0 22px}
+.plan li{padding:11px 0;border-bottom:1px solid var(--rule);font-size:15.5px;display:flex;gap:14px;justify-content:space-between}
+.plan li span:last-child{font-family:var(--mono);font-size:14px;color:var(--forest);white-space:nowrap;font-weight:500}
+.plan .who{font-size:15px;color:#3A4740;background:var(--paper);padding:16px 18px;border-inline-start:2px solid var(--moss)}
+.plan .who b{font-family:var(--body);font-weight:600;color:var(--forest);display:block;margin-bottom:4px}
+
+/* ── รายวิชา ── */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{
+  font-family:var(--body);font-size:14.5px;font-weight:500;padding:10px 18px;
+  background:transparent;border:1px solid var(--rule);border-radius:2px;
+  color:#3A4740;cursor:pointer;transition:all .15s;
+}
+.tabs button:hover{border-color:var(--moss);color:var(--forest)}
+.tabs button[aria-selected="true"]{background:var(--forest);border-color:var(--forest);color:var(--paper)}
+.courses{border:1px solid var(--rule);background:var(--white)}
+.course{
+  display:grid;grid-template-columns:96px 1fr auto;gap:20px;align-items:baseline;
+  padding:16px 22px;border-bottom:1px solid var(--rule);
+}
+.course:last-child{border-bottom:0}
+.course:hover{background:var(--paper)}
+.c-code{font-family:var(--mono);font-size:13px;color:var(--moss);font-weight:500}
+.c-th{font-weight:600;font-size:16px;line-height:1.5}
+.c-en{font-family:var(--mono);font-size:12.5px;color:#6B7A71;line-height:1.5;display:block;font-weight:400}
+.c-cr{font-family:var(--mono);font-size:13px;color:var(--forest);white-space:nowrap}
+.grp-note{font-size:15px;color:#3A4740;background:var(--paper);border:1px solid var(--rule);border-bottom:0;padding:16px 22px;margin:0}
+
+/* ── แผนการศึกษา ── */
+.terms{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+@media(min-width:700px){.terms{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.terms{grid-template-columns:repeat(4,1fr)}}
+.term{background:var(--white);padding:26px 22px}
+.term-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+  padding-bottom:12px;border-bottom:2px solid var(--forest);margin-bottom:16px}
+.term-h b{font-family:var(--display);font-size:17px}
+.term-h span{font-family:var(--mono);font-size:12.5px;color:var(--gold)}
+.term ul{list-style:none;padding:0;margin:0}
+.term li{font-size:14.5px;padding:8px 0;border-bottom:1px dotted var(--rule);line-height:1.5}
+.term li:last-child{border-bottom:0}
+.term li code{font-family:var(--mono);font-size:12px;color:var(--moss);display:block}
+
+/* ── คณาจารย์ ── */
+.people{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
+@media(min-width:760px){.people{grid-template-columns:repeat(3,1fr)}}
+.person{background:var(--white);padding:30px 26px}
+.avatar{
+  width:56px;height:56px;border-radius:50%;background:var(--forest);color:var(--gold-soft);
+  display:grid;place-items:center;font-family:var(--display);font-size:20px;font-weight:600;margin-bottom:18px;
+}
+.person h3{font-size:18px;margin-bottom:3px}
+.person .role{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:12px}
+.person .deg{font-size:14.5px;color:#3A4740;line-height:1.6}
+.faculty-list{margin-top:26px;background:var(--white);border:1px solid var(--rule);padding:26px}
+.faculty-list h4{font-size:16px;margin-bottom:14px}
+.faculty-list ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+@media(min-width:700px){.faculty-list ul{grid-template-columns:1fr 1fr}}
+.faculty-list li{font-size:15px;color:#3A4740;padding-inline-start:16px;position:relative}
+.faculty-list li::before{content:"";position:absolute;inset-inline-start:0;top:.72em;width:6px;height:1px;background:var(--gold)}
+
+/* ── รับสมัคร ── */
+.admit{display:grid;gap:22px}
+@media(min-width:900px){.admit{grid-template-columns:1fr 1fr}}
+.box{background:var(--white);border:1px solid var(--rule);padding:30px 28px}
+.box h3{font-size:19px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+.box ol,.box ul{margin:0;padding-inline-start:20px}
+.box li{font-size:15.5px;color:#28332C;margin-bottom:11px;line-height:1.66}
+.box li:last-child{margin-bottom:0}
+.gpa{font-family:var(--display);font-size:34px;color:var(--forest);line-height:1.1;display:block;margin-bottom:4px}
+.gpa-lbl{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:18px}
+
+.fees{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:22px}
+@media(min-width:640px){.fees{grid-template-columns:1fr 1fr}}
+.fee{background:var(--white);padding:26px}
+.fee b{display:block;font-family:var(--display);font-size:30px;color:var(--forest);line-height:1.2}
+.fee small{font-size:14px;color:#5A6960;display:block;margin-top:6px}
+
+/* ── อาชีพ ── */
+.careers{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0}
+.careers li{
+  list-style:none;background:var(--white);border:1px solid var(--rule);
+  padding:11px 20px;font-size:15.5px;border-radius:2px;
+}
+.careers li:hover{border-color:var(--moss);color:var(--forest)}
+
+/* ── FAQ ── */
+.faq{border:1px solid var(--rule);background:var(--white)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  padding:20px 24px;cursor:pointer;font-weight:600;font-size:16.5px;
+  list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:flex-start;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--gold);font-size:20px;line-height:1;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{background:var(--paper)}
+.faq .ans{padding:0 24px 22px;font-size:15.5px;color:#3A4740;max-width:76ch}
+
+/* ── ติดต่อ ── */
+.contact{background:var(--forest);color:#DDE6E0}
+.contact h2{color:var(--white)}
+.contact .sect-lead{color:#B8C9BF}
+.contact .eyebrow{color:var(--gold-soft)}
+.contact .eyebrow::after{background:rgba(255,255,255,.2)}
+.ccols{display:grid;gap:32px}
+@media(min-width:800px){.ccols{grid-template-columns:1.1fr 1fr}}
+.cline{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:15.5px}
+.cline b{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--gold-soft);width:78px;flex:none;padding-top:3px;font-weight:500}
+.cline a{color:#DDE6E0}
+.contact .btn-line{border-color:var(--gold-soft);color:var(--gold-soft)}
+.contact .btn-line:hover{background:var(--gold-soft);color:var(--forest)}
+.contact .btn-fill{background:var(--gold-soft);border-color:var(--gold-soft);color:var(--forest)}
+.contact .btn-fill:hover{background:var(--white);border-color:var(--white)}
+
+footer{background:var(--ink);color:#8A9A90;font-size:13.5px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#B8C9BF}
+
+.note{font-size:14px;color:#5A6960;margin-top:22px;padding-inline-start:16px;border-inline-start:2px solid var(--stone)}
+.mono-inline{font-family:var(--mono);font-size:14px}
+
+/* ── เข้าถึงได้ ── */
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--forest);color:var(--paper);padding:12px 20px;z-index:100}
+.skip:focus{inset-inline-start:0}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+
+@media(max-width:900px){
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat{border-inline-start:1px solid var(--rule);padding:24px 20px}
+  .stat:nth-child(odd){border-inline-start:0;padding-inline-start:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--rule)}
+}
+@media(max-width:820px){
+  nav.main{
+    position:absolute;top:100%;inset-inline:0;flex-direction:column;gap:0;
+    background:var(--paper);border-bottom:1px solid var(--rule);padding:8px var(--gut) 18px;
+  }
+  nav.main[hidden]{display:none}
+  nav.main a{padding:12px 0;border-bottom:1px solid var(--rule)}
+  .burger{display:block}
+  .course{grid-template-columns:1fr auto;gap:8px 16px}
+  .c-code{grid-column:1/-1;font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+
+<!-- ลบ <div class="draft"> ทั้งบล็อกนี้ เมื่อหลักสูตรผ่านความเห็นชอบสภามหาวิทยาลัยแล้ว -->
+<div class="draft">
+  <div class="wrap">
+    <span><b>ฉบับร่าง</b> · หลักสูตรปรับปรุง พ.ศ. 2570 อยู่ระหว่างเสนอขอความเห็นชอบ เริ่มใช้ภาคต้น ปีการศึกษา 2570</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <span class="seal">MSU</span>
+      <span>
+        <span class="brand-t">วิทยาการวิจัยและเวชศาสตร์ชุมชน</span>
+        <span class="brand-s">คณะแพทยศาสตร์ มหาวิทยาลัยมหาสารคาม</span>
+      </span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="เปิดเมนู">☰</button>
+    <nav class="main" id="nav">
+      <a href="#about">จุดเด่น</a>
+      <a href="#plos">ผลลัพธ์การเรียนรู้</a>
+      <a href="#structure">แผนการเรียน</a>
+      <a href="#courses">รายวิชา</a>
+      <a href="#people">คณาจารย์</a>
+      <a href="#admission">รับสมัคร</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ══════════ HERO ══════════ -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-code">รหัสหลักสูตร 25550211103569 · หลักสูตรปรับปรุง พ.ศ. 2570 · แผน 1 แบบวิชาการ</div>
+
+    <h1>หลักสูตรวิทยาศาสตรมหาบัณฑิต<br>สาขาวิชา<em>วิทยาการวิจัยและเวชศาสตร์ชุมชน</em></h1>
+    <p class="hero-en">Master of Science Program in Research Science and Community Medicine · Faculty of Medicine, Mahasarakham University</p>
+
+    <p class="philosophy">บูรณาการศาสตร์ด้านวิทยาศาสตร์สุขภาพและเทคโนโลยี เพื่อสร้างองค์ความรู้ด้านการวิจัยและนวัตกรรม ในการพัฒนาสุขภาพชุมชน</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-fill" href="#admission">คุณสมบัติและการสมัคร</a>
+      <a class="btn btn-line" href="#structure">ดูโครงสร้างหลักสูตร</a>
+    </div>
+
+    <!-- ลายเซ็นของหน้า: นับหน่วยกิตทั้ง 36 หน่วยกิตเป็นขีด ── สลับได้ตามแผนการเรียน -->
+    <div class="ledger">
+      <div class="ledger-head">
+        <div class="ledger-title">36 หน่วยกิต · จำแนกตามหมวดวิชา</div>
+        <div class="toggle" role="group" aria-label="เลือกแผนการเรียน">
+          <button type="button" data-plan="k1" aria-pressed="false">แบบ ก1</button>
+          <button type="button" data-plan="k2" aria-pressed="true">แบบ ก2</button>
+        </div>
+      </div>
+      <div class="ticks" id="ticks" aria-hidden="true"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>36</b><small>หน่วยกิตตลอดหลักสูตร</small></div>
+    <div class="stat"><b>2</b><small>ปีการศึกษา (4 ภาคเรียน)</small></div>
+    <div class="stat"><b>29</b><small>รายวิชาเปิดสอน</small></div>
+    <div class="stat"><b>1 : 1</b><small>สัดส่วนอาจารย์ต่อนิสิต</small></div>
+  </div>
+</div>
+
+<!-- ══════════ จุดเด่น ══════════ -->
+<section id="about" class="reveal">
+  <div class="wrap">
+    <div class="eyebrow">ทำไมต้องหลักสูตรนี้</div>
+    <h2 class="sect-h">หลักสูตรเวชศาสตร์ชุมชนที่ขับเคลื่อนด้วยงานวิจัยและนวัตกรรม</h2>
+    <p class="sect-lead">ออกแบบสำหรับบุคลากรทางการแพทย์และสาธารณสุข นักวิชาการ นักวิจัย และผู้ปฏิบัติงานด้านสุขภาพชุมชน ที่ต้องการก้าวสู่บทบาทผู้นำด้านสุขภาพชุมชน นักวิจัย หรือผู้กำหนดนโยบายด้านสุขภาพ</p>
+
+    <div class="grid3">
+      <div class="feat">
+        <div class="feat-n">01</div>
+        <h3>วิจัยเป็นแกนกลาง ไม่ใช่ส่วนต่อท้าย</h3>
+        <p>บูรณาการระเบียบวิธีวิจัย ชีวสถิติ ระบาดวิทยา และเทคโนโลยีสารสนเทศเข้าด้วยกันอย่างเป็นระบบ ตั้งแต่การออกแบบ ดำเนินการ จนถึงการเผยแพร่ผลงาน</p>
+      </div>
+      <div class="feat">
+        <div class="feat-n">02</div>
+        <h3>ออกแบบย้อนกลับจากผลลัพธ์ผู้เรียน</h3>
+        <p>ใช้หลัก Backward Curriculum Design ร่วมกับ Outcome-Based Education และเกณฑ์ AUN-QA กำหนด PLOs ก่อน แล้วจึงออกแบบรายวิชาและการประเมินให้สอดคล้องกันตามหลัก constructive alignment</p>
+      </div>
+      <div class="feat">
+        <div class="feat-n">03</div>
+        <h3>อ้างอิงกรอบสมรรถนะระดับสากล</h3>
+        <p>ผลลัพธ์การเรียนรู้พัฒนาจากกรอบสมรรถนะขององค์การอนามัยโลก (WHO, 2022 และ 2024) ครอบคลุม 6 domain ตั้งแต่ community-centeredness จนถึง evidence-informed practice</p>
+      </div>
+      <div class="feat">
+        <div class="feat-n">04</div>
+        <h3>เรียนออนไลน์ควบชั้นเรียน</h3>
+        <p>จัดการเรียนการสอนทั้งระบบออนไลน์และระบบปกติในเวลาราชการที่คณะแพทยศาสตร์ พร้อมเปิดรับทั้งระบบในเวลาและนอกเวลาราชการ ยืดหยุ่นสำหรับผู้เรียนที่ทำงานประจำ</p>
+      </div>
+      <div class="feat">
+        <div class="feat-n">05</div>
+        <h3>ดูแลใกล้ชิด สัดส่วน 1 : 1</h3>
+        <p>อาจารย์ประจำหลักสูตร 14 คน ต่อแผนการรับนิสิตตลอดหลักสูตร 12 คน นิสิตจึงได้รับการดูแลจากอาจารย์ที่ปรึกษาอย่างใกล้ชิดตลอดกระบวนการทำวิทยานิพนธ์</p>
+      </div>
+      <div class="feat">
+        <div class="feat-n">06</div>
+        <h3>ปูทางสู่การตีพิมพ์</h3>
+        <p>มีรายวิชาสัมมนาพัฒนาโครงร่างวิจัยและสัมมนาความก้าวหน้าการวิจัย พร้อมระบบให้ข้อมูลป้อนกลับต่อเนื่องทุกระยะ ตั้งแต่โครงร่างจนถึงการเขียนบทความเพื่อตีพิมพ์</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PLOs ══════════ -->
+<section id="plos" class="alt reveal">
+  <div class="wrap">
+    <div class="eyebrow">ผลลัพธ์การเรียนรู้ของหลักสูตร</div>
+    <h2 class="sect-h">เมื่อสำเร็จการศึกษา มหาบัณฑิตจะทำสิ่งเหล่านี้ได้</h2>
+    <p class="sect-lead">ผลลัพธ์การเรียนรู้ระดับหลักสูตร (Program Learning Outcomes) ทั้ง 6 ข้อ ครอบคลุมตั้งแต่การแสวงหาความรู้ ไปจนถึงการทำงานร่วมกับชุมชนอย่างมีจริยธรรม แต่ละข้อมีพฤติกรรมบ่งชี้ เครื่องมือประเมิน และเกณฑ์การผ่านที่ระบุชัดเจน</p>
+
+    <div class="plos">
+      <div class="plo"><span class="plo-k">PLO 1</span><p>แสวงหา สืบค้น และจัดการองค์ความรู้ รวมถึงงานวิจัยด้านเวชศาสตร์ชุมชนและระบบสุขภาพ จากแหล่งข้อมูลทางวิชาการระดับชาติและนานาชาติ โดยใช้เทคโนโลยีสารสนเทศอย่างเหมาะสม เพื่อสนับสนุนการเรียนรู้ตลอดชีวิตและการทำวิจัยด้านเวชศาสตร์ชุมชน</p></div>
+      <div class="plo"><span class="plo-k">PLO 2</span><p>วิเคราะห์ ตีความ และวิพากษ์งานวิจัย หรือสถานการณ์ปัญหาสุขภาพของชุมชนอย่างมีวิจารณญาณ โดยใช้หลักฐานเชิงประจักษ์และกรอบแนวคิดทางเวชศาสตร์ชุมชน เพื่อประกอบการตัดสินใจอย่างมีเหตุผล</p></div>
+      <div class="plo"><span class="plo-k">PLO 3</span><p>ประยุกต์ใช้องค์ความรู้ด้านระเบียบวิธีวิจัย ชีวสถิติ ระบาดวิทยา เทคโนโลยีสารสนเทศ และเวชศาสตร์ชุมชน ในการออกแบบงานวิจัยหรือนวัตกรรมที่ตอบสนองต่อการป้องกันและแก้ไขปัญหาสุขภาพชุมชน</p></div>
+      <div class="plo"><span class="plo-k">PLO 4</span><p>ดำเนินการงานวิจัยหรือการพัฒนานวัตกรรมด้านเวชศาสตร์ชุมชน โดยบูรณาการองค์ความรู้ด้านระเบียบวิธีวิจัย ชีวสถิติ ระบาดวิทยา เทคโนโลยีสารสนเทศ และเวชศาสตร์ชุมชน เพื่อแก้ไขปัญหาสุขภาพในบริบทชุมชนอย่างเป็นระบบ</p></div>
+      <div class="plo"><span class="plo-k">PLO 5</span><p>ดำเนินการวิจัยโดยยึดหลักคุณธรรม จริยธรรมการวิจัย ความรับผิดชอบต่อวิชาชีพและสังคม รวมทั้งปฏิบัติตามกฎหมาย กฎระเบียบ และข้อบังคับที่เกี่ยวข้องอย่างเคร่งครัด</p></div>
+      <div class="plo"><span class="plo-k">PLO 6</span><p>สื่อสารและทำงานร่วมกับทีมสหวิชาชีพและชุมชนในการส่งเสริม ป้องกัน และแก้ไขปัญหาสุขภาพ โดยคำนึงถึงบริบททางสังคม วัฒนธรรม และภูมิปัญญาท้องถิ่น</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ แผนการเรียน ══════════ -->
+<section id="structure" class="reveal">
+  <div class="wrap">
+    <div class="eyebrow">โครงสร้างหลักสูตร</div>
+    <h2 class="sect-h">สองแบบการเรียน จำนวนหน่วยกิตเท่ากัน แต่คนละเส้นทาง</h2>
+    <p class="sect-lead">ทั้งสองแบบอยู่ภายใต้แผน 1 แบบวิชาการ (ทำวิทยานิพนธ์) รวมไม่น้อยกว่า 36 หน่วยกิต ต่างกันที่สัดส่วนระหว่างรายวิชาและงานวิจัย</p>
+
+    <div class="plans">
+      <div class="plan">
+        <h3>แบบ ก1</h3>
+        <div class="tag">RESEARCH-INTENSIVE</div>
+        <ul>
+          <li><span>วิทยานิพนธ์</span><span>36 นก.</span></li>
+          <li><span>รายวิชานับหน่วยกิต</span><span>—</span></li>
+          <li><span>รายวิชาเสริม (ไม่นับหน่วยกิต)</span><span>ตามที่ปรึกษากำหนด</span></li>
+          <li><span>รวม</span><span>36 นก.</span></li>
+        </ul>
+        <p class="who"><b>เหมาะกับใคร</b>ผู้ที่มีพื้นฐานวิชาการเข้มแข็ง (GPAX ไม่น้อยกว่า 3.25) และมีโจทย์วิจัยชัดเจนแล้ว พร้อมทุ่มเวลาให้งานวิจัยเต็มที่ตลอดสองปี</p>
+      </div>
+
+      <div class="plan b">
+        <h3>แบบ ก2</h3>
+        <div class="tag">COURSEWORK + THESIS</div>
+        <ul>
+          <li><span>กลุ่มวิชาแกน (บังคับ)</span><span>18 นก.</span></li>
+          <li><span>กลุ่มวิชาเฉพาะ (เลือก)</span><span>ไม่น้อยกว่า 6 นก.</span></li>
+          <li><span>วิทยานิพนธ์</span><span>12 นก.</span></li>
+          <li><span>รวม</span><span>36 นก.</span></li>
+        </ul>
+        <p class="who"><b>เหมาะกับใคร</b>ผู้ที่ต้องการวางรากฐานด้านระเบียบวิธีวิจัย ชีวสถิติ และระบาดวิทยาอย่างเป็นระบบ ก่อนลงมือทำวิทยานิพนธ์</p>
+      </div>
+    </div>
+
+    <p class="note">การจัดการศึกษาเป็นระบบทวิภาค ภาคต้นเดือนมิถุนายนถึงตุลาคม ภาคปลายเดือนพฤศจิกายนถึงมีนาคม ไม่มีภาคฤดูร้อน</p>
+  </div>
+</section>
+
+<!-- ══════════ รายวิชา ══════════ -->
+<section id="courses" class="alt reveal">
+  <div class="wrap">
+    <div class="eyebrow">รายวิชา</div>
+    <h2 class="sect-h">วิชาแกน 8 วิชา และวิชาเลือกอีก 21 วิชา ใน 2 กลุ่มความเชี่ยวชาญ</h2>
+    <p class="sect-lead">ตัวเลขในวงเล็บคือหน่วยกิต (บรรยาย–ปฏิบัติ–ศึกษาด้วยตนเอง) ต่อสัปดาห์</p>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="core">วิชาแกน (บังคับ) · 18 นก.</button>
+      <button role="tab" aria-selected="false" data-tab="fam">เลือก · พัฒนาสุขภาพครอบครัวและชุมชน</button>
+      <button role="tab" aria-selected="false" data-tab="epi">เลือก · วิทยาการระบาด</button>
+    </div>
+
+    <div id="pane-core">
+      <div class="courses">
+        <div class="course"><span class="c-code">1511 101</span><span class="c-th">วิทยาระเบียบวิธีวิจัยในงานวิจัยด้านสุขภาพ<span class="c-en">Research Methodology in Health Research</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 102</span><span class="c-th">ชีวสถิติประยุกต์<span class="c-en">Applied Biostatistics</span></span><span class="c-cr">3(2-2-5)</span></div>
+        <div class="course"><span class="c-code">1511 103</span><span class="c-th">วิทยาการระบาดประยุกต์<span class="c-en">Applied Epidemiology</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 104</span><span class="c-th">เวชศาสตร์ครอบครัวและชุมชน<span class="c-en">Family and Community Medicine</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 105</span><span class="c-th">การวิพากษ์งานวิจัยด้านสุขภาพอย่างมีวิจารณญาณ<span class="c-en">Critical Appraisal in Health Research</span></span><span class="c-cr">2(1-2-3)</span></div>
+        <div class="course"><span class="c-code">1511 106</span><span class="c-th">สัมมนาการพัฒนาโครงร่างการวิจัยทางวิทยาศาสตร์สุขภาพ<span class="c-en">Seminar in Health Science Research Proposal Development</span></span><span class="c-cr">1(0-2-1)</span></div>
+        <div class="course"><span class="c-code">1511 107</span><span class="c-th">สัมมนาความก้าวหน้าการวิจัยทางวิทยาศาสตร์สุขภาพ<span class="c-en">Seminar in Health Science Research Progress</span></span><span class="c-cr">1(0-2-1)</span></div>
+        <div class="course"><span class="c-code">1511 108</span><span class="c-th">การฝึกปฏิบัติภาคสนามด้านสุขภาพชุมชนและประชากร<span class="c-en">Field Practice in Community and Population Health</span></span><span class="c-cr">2(0-6-2)</span></div>
+      </div>
+    </div>
+
+    <div id="pane-fam" hidden>
+      <p class="grp-note">มุ่งเน้นแนวคิด ทฤษฎี และหลักการพื้นฐานด้านการพัฒนาและจัดการระบบสุขภาพ ตั้งแต่ระดับชุมชนจนถึงระดับโลก การจัดการสุขภาพตามกลุ่มวัย และการออกแบบโปรแกรม นวัตกรรม และเทคโนโลยีด้านสุขภาพ โดยใช้หลักสุขภาพหนึ่งเดียว (One Health)</p>
+      <div class="courses">
+        <div class="course"><span class="c-code">1511 201</span><span class="c-th">วิจัยและพัฒนานวัตกรรมสุขภาพชุมชน<span class="c-en">Research Innovation and Technology in Health Science</span></span><span class="c-cr">3(2-2-5)</span></div>
+        <div class="course"><span class="c-code">1511 202</span><span class="c-th">การจัดการระบบบริการสุขภาพ<span class="c-en">Health Care System Management</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 203</span><span class="c-th">การพัฒนาระบบสุขภาพชุมชน<span class="c-en">Community Health System Development</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 204</span><span class="c-th">การจัดการปัญหาสุขภาพและส่งเสริมสุขภาพตามกลุ่มวัยในครอบครัวและชุมชน<span class="c-en">Health Problem Management and Health Promotion by Age Group in Family and Community</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 205</span><span class="c-th">การเสริมสร้างความรอบรู้ด้านสุขภาพ<span class="c-en">Health Literacy Enhancement</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 206</span><span class="c-th">พฤติกรรมสุขภาพและการส่งเสริมสุขภาพประยุกต์<span class="c-en">Applied Health Behavior and Health Promotion</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 207</span><span class="c-th">โปรแกรมการสร้างเสริมสุขภาพผู้สูงอายุ<span class="c-en">Health Promotion Program for Old Adults</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 208</span><span class="c-th">การฟื้นฟูสมรรถภาพคนพิการโดยชุมชน<span class="c-en">Community-Based Rehabilitation</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 209</span><span class="c-th">การบริหารจัดการในภาวะวิกฤติและภาวะฉุกเฉินด้านสาธารณสุข<span class="c-en">Crisis Situation and Public Health Emergencies Management</span></span><span class="c-cr">3(2-2-5)</span></div>
+        <div class="course"><span class="c-code">1511 210</span><span class="c-th">จิตวิทยาสังคมและการสร้างเสริมสุขภาพจิต<span class="c-en">Social Psychology and Psychological Health Promotion</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 211</span><span class="c-th">การใช้ยาและสารเสพติดในทางที่ผิดกับกลยุทธ์ทางสาธารณสุข<span class="c-en">Drug and Substance Abuse and Public Health Strategies</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 212</span><span class="c-th">โภชนาการและความมั่นคงทางอาหาร<span class="c-en">Nutrition and Food Security</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 213</span><span class="c-th">มานุษยวิทยาการแพทย์<span class="c-en">Medical Anthropology</span></span><span class="c-cr">3(3-0-6)</span></div>
+      </div>
+    </div>
+
+    <div id="pane-epi" hidden>
+      <p class="grp-note">มุ่งเน้นความรู้พื้นฐานด้านระบาดวิทยาประยุกต์ ระบาดวิทยาคลินิก ระบาดวิทยาเชิงสังคม การควบคุมโรคและภัยสุขภาพโดยใช้หลักระบาดวิทยา และการใช้เทคโนโลยีสารสนเทศทางสุขภาพ</p>
+      <div class="courses">
+        <div class="course"><span class="c-code">1511 301</span><span class="c-th">ชีวสถิติขั้นสูง<span class="c-en">Advanced Biostatistics</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 302</span><span class="c-th">วิทยาการระบาดเชิงสังคม<span class="c-en">Social Epidemiology</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 303</span><span class="c-th">การจัดการระบบสารสนเทศด้านสุขภาพ<span class="c-en">Health Information System Management</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 304</span><span class="c-th">การประเมินเศรษฐศาสตร์สุขภาพ<span class="c-en">Health Economic Evaluation</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 305</span><span class="c-th">การป้องกันควบคุมโรคและภัยสุขภาพในชุมชน<span class="c-en">Disease Prevention and Control in Community</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 306</span><span class="c-th">การประเมินเทคโนโลยีด้านสุขภาพ<span class="c-en">Health Technology Evaluation</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 307</span><span class="c-th">เวชศาสตร์เชิงประจักษ์<span class="c-en">Evidence-Based Medicine</span></span><span class="c-cr">3(3-0-6)</span></div>
+        <div class="course"><span class="c-code">1511 308</span><span class="c-th">วิทยาการข้อมูลด้านสุขภาพประชากร<span class="c-en">Data Science in Population Health</span></span><span class="c-cr">3(2-2-5)</span></div>
+      </div>
+    </div>
+
+    <p class="note">หมวดวิชาประสบการณ์การวิจัย — <span class="mono-inline">1511 001</span> วิทยานิพนธ์ 36 หน่วยกิต (สำหรับแบบ ก1) และ <span class="mono-inline">1511 002</span> วิทยานิพนธ์ 12 หน่วยกิต (สำหรับแบบ ก2)</p>
+  </div>
+</section>
+
+<!-- ══════════ แผนการศึกษา ══════════ -->
+<section id="plan" class="reveal">
+  <div class="wrap">
+    <div class="eyebrow">แผนการศึกษา</div>
+    <h2 class="sect-h">สองปี สี่ภาคเรียน</h2>
+    <p class="sect-lead">สลับดูแผนการศึกษาของแต่ละแบบได้ที่ปุ่มด้านล่าง</p>
+
+    <div class="toggle" role="group" aria-label="เลือกแผนการศึกษา" style="margin-bottom:30px">
+      <button type="button" data-plan="k1" aria-pressed="false">แบบ ก1</button>
+      <button type="button" data-plan="k2" aria-pressed="true">แบบ ก2</button>
+    </div>
+
+    <div class="terms" id="terms"></div>
+  </div>
+</section>
+
+<!-- ══════════ คณาจารย์ ══════════ -->
+<section id="people" class="alt reveal">
+  <div class="wrap">
+    <div class="eyebrow">คณาจารย์</div>
+    <h2 class="sect-h">อาจารย์ผู้รับผิดชอบหลักสูตร</h2>
+    <p class="sect-lead">ทีมที่ดูแลการออกแบบ บริหาร และประกันคุณภาพหลักสูตร ร่วมกับอาจารย์ประจำหลักสูตรรวม 14 คน</p>
+
+    <div class="people">
+      <div class="person">
+        <div class="avatar">นอ</div>
+        <h3>รศ.ดร.นิรันดร์ อินทรัตน์</h3>
+        <div class="role">ประธานหลักสูตร</div>
+        <p class="deg">ปร.ด. (ระบาดวิทยา) มหาวิทยาลัยสงขลานครินทร์<br>วท.ม. (ชีวสถิติ) มหาวิทยาลัยขอนแก่น</p>
+      </div>
+      <div class="person">
+        <div class="avatar">วจ</div>
+        <h3>รศ.ดร.ภญ.วรัญญา จตุพรประเสริฐ</h3>
+        <div class="role">อาจารย์ผู้รับผิดชอบหลักสูตร</div>
+        <p class="deg">ปร.ด. (วิจัยและพัฒนาเภสัชภัณฑ์) มหาวิทยาลัยขอนแก่น<br>ภ.บ. (เภสัชศาสตร์) มหาวิทยาลัยขอนแก่น</p>
+      </div>
+      <div class="person">
+        <div class="avatar">รว</div>
+        <h3>ผศ.ดร.ราณี วงศ์คงเดช</h3>
+        <div class="role">อาจารย์ผู้รับผิดชอบหลักสูตร</div>
+        <p class="deg">ปร.ด. (การพัฒนาสุขภาพชุมชน) มหาวิทยาลัยขอนแก่น<br>ส.ม. (สุขศึกษาและการส่งเสริมสุขภาพ) มหาวิทยาลัยขอนแก่น</p>
+      </div>
+    </div>
+
+    <div class="faculty-list">
+      <h4>อาจารย์ประจำหลักสูตรท่านอื่น</h4>
+      <ul>
+        <li>รศ.ดร.ณัฏฐ์ ปะละชัย — ประสาทวิทยาศาสตร์</li>
+        <li>รศ.ดร.ต้องจิตร ถันชมนาง — ปรสิตวิทยา</li>
+        <li>รศ.ดร.เบญจพร บุรารัตน์ — เภสัชวิทยา</li>
+        <li>ผศ.ดร.นันทวรรณ ทิพยเนตร — การพัฒนาสุขภาพชุมชน</li>
+        <li>ผศ.ดร.ดรุณี พ่วงพรพิทักษ์ — ชีวเคมีทางการแพทย์</li>
+        <li>ผศ.ดร.อดิศร วงศ์คงเดช — Public Health (นานาชาติ)</li>
+        <li>อ.ดร.ธารินี ศรีศักดิ์นอก — วิทยาศาสตร์สุขภาพ</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ รับสมัคร ══════════ -->
+<section id="admission" class="reveal">
+  <div class="wrap">
+    <div class="eyebrow">คุณสมบัติและการรับสมัคร</div>
+    <h2 class="sect-h">ใครสมัครได้บ้าง</h2>
+    <p class="sect-lead">ผู้สมัครต้องสำเร็จการศึกษา หรือกำลังศึกษาอยู่ในภาคการศึกษาสุดท้ายระดับปริญญาตรีหรือเทียบเท่า ทั้งในหรือต่างประเทศ จากสถาบันอุดมศึกษาที่คณะกรรมการมาตรฐานการอุดมศึกษารับรอง</p>
+
+    <div class="admit">
+      <div class="box">
+        <h3>แบบ ก1 · ทำเฉพาะวิทยานิพนธ์</h3>
+        <span class="gpa-lbl">คะแนนเฉลี่ยสะสมขั้นต่ำ</span>
+        <span class="gpa">3.25</span>
+        <ul>
+          <li>มีคะแนนเฉลี่ยสะสมไม่น้อยกว่า 3.25 จากระบบ 4.00 หรือได้รับความเห็นชอบจากคณะกรรมการบริหารหลักสูตร</li>
+          <li>มีคุณสมบัติอื่นตามที่มหาวิทยาลัยกำหนด</li>
+          <li>ไม่เป็นผู้พ้นสภาพการเป็นนิสิตตามข้อบังคับมหาวิทยาลัยมหาสารคาม ว่าด้วยการศึกษาระดับบัณฑิตศึกษา พ.ศ. 2566</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>แบบ ก2 · เรียนรายวิชาร่วมกับวิทยานิพนธ์</h3>
+        <span class="gpa-lbl">คะแนนเฉลี่ยสะสมขั้นต่ำ</span>
+        <span class="gpa">2.50</span>
+        <ul>
+          <li>มีคะแนนเฉลี่ยสะสมไม่น้อยกว่า 2.50 จากระบบ 4.00 หรือได้รับความเห็นชอบจากคณะกรรมการบริหารหลักสูตร</li>
+          <li>มีคุณสมบัติอื่นตามที่มหาวิทยาลัยกำหนด</li>
+          <li>ไม่เป็นผู้พ้นสภาพการเป็นนิสิตตามข้อบังคับมหาวิทยาลัยมหาสารคาม ว่าด้วยการศึกษาระดับบัณฑิตศึกษา พ.ศ. 2566</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-size:20px;margin:44px 0 6px">เกณฑ์การสำเร็จการศึกษา</h3>
+    <p style="font-size:15px;color:#5A6960;margin-bottom:18px">ใช้ร่วมกันทั้งแบบ ก1 และ ก2</p>
+    <div class="box">
+      <ul>
+        <li>ศึกษารายวิชาครบถ้วนตามโครงสร้างหลักสูตร และได้คะแนนเฉลี่ยสะสมไม่ต่ำกว่า 3.00</li>
+        <li>สอบผ่านการสอบวัดความรู้ด้านภาษาที่ไม่ใช่ภาษาประจำชาติ ตามหลักเกณฑ์ของบัณฑิตวิทยาลัย</li>
+        <li>สอบผ่านการสอบวิทยานิพนธ์แบบปากเปล่าในระบบเปิดให้ผู้สนใจเข้ารับฟังได้ และส่งวิทยานิพนธ์ฉบับสมบูรณ์</li>
+        <li>ผลงานวิทยานิพนธ์หรือส่วนหนึ่งของวิทยานิพนธ์ได้รับการตีพิมพ์หรือตอบรับให้ตีพิมพ์ ซึ่งสามารถสืบค้นได้ตามที่มหาวิทยาลัยกำหนด</li>
+        <li>มีผลการสอบวัดความรู้และทักษะภาษาอังกฤษ และทักษะเทคโนโลยีดิจิทัลก่อนสำเร็จการศึกษา ตามประกาศมหาวิทยาลัยมหาสารคาม พ.ศ. 2568 (สำหรับผู้เข้าศึกษาตั้งแต่ปีการศึกษา 2567 เป็นต้นไป)</li>
+      </ul>
+    </div>
+
+    <h3 style="font-size:20px;margin:44px 0 6px">ค่าธรรมเนียมการศึกษา</h3>
+    <p style="font-size:15px;color:#5A6960;margin-bottom:18px">เหมาจ่ายต่อภาคการศึกษา</p>
+    <div class="fees">
+      <div class="fee"><b>25,000 บาท</b><small>นิสิตไทย · ต่อภาคการศึกษา (รวมตลอดหลักสูตร 100,000 บาท)</small></div>
+      <div class="fee"><b>82,500 บาท</b><small>นิสิตต่างชาติ · ต่อภาคการศึกษา (รวมตลอดหลักสูตร 330,000 บาท)</small></div>
+    </div>
+    <p class="note">อัตราค่าธรรมเนียมอ้างอิงจากงบประมาณตามแผนในเล่มหลักสูตร โปรดตรวจสอบอัตราที่บังคับใช้จริงจากประกาศมหาวิทยาลัยมหาสารคามในปีการศึกษาที่สมัคร หลักสูตรเปิดรับทั้งระบบในเวลาราชการและนอกเวลาราชการ</p>
+  </div>
+</section>
+
+<!-- ══════════ อาชีพ ══════════ -->
+<section class="alt reveal">
+  <div class="wrap">
+    <div class="eyebrow">หลังสำเร็จการศึกษา</div>
+    <h2 class="sect-h">เส้นทางอาชีพของมหาบัณฑิต</h2>
+    <p class="sect-lead">นอกจากอาชีพเหล่านี้ ผู้สำเร็จการศึกษายังสามารถศึกษาต่อในระดับที่สูงขึ้นในสาขาวิชาที่เกี่ยวข้อง</p>
+    <ul class="careers">
+      <li>นักวิชาการสาธารณสุข</li>
+      <li>นักวิจัยและนักวิทยาศาสตร์ด้านวิทยาศาสตร์สุขภาพ ภาครัฐและเอกชน</li>
+      <li>ครู / อาจารย์</li>
+      <li>นักวิเคราะห์แผนและนโยบาย</li>
+      <li>แพทย์ พยาบาล (เพิ่มความเชี่ยวชาญจากอาชีพเดิม)</li>
+      <li>นักพัฒนาชุมชน</li>
+      <li>อาชีพอิสระ</li>
+      <li>ศึกษาต่อระดับปริญญาเอก</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════ FAQ ══════════ -->
+<section class="reveal">
+  <div class="wrap">
+    <div class="eyebrow">คำถามที่พบบ่อย</div>
+    <h2 class="sect-h">ข้อสงสัยก่อนตัดสินใจ</h2>
+    <div class="faq" style="margin-top:38px">
+      <details>
+        <summary>ทำงานประจำอยู่ เรียนไหวไหม</summary>
+        <div class="ans">หลักสูตรจัดการเรียนการสอนทั้งระบบออนไลน์และระบบปกติที่คณะแพทยศาสตร์ และมีแผนการรับนิสิตทั้งระบบในเวลาราชการและนอกเวลาราชการ อย่างไรก็ตาม รายวิชาฝึกปฏิบัติภาคสนามและการเก็บข้อมูลวิทยานิพนธ์ต้องใช้เวลาลงพื้นที่จริง จึงควรหารือกับต้นสังกัดล่วงหน้า</div>
+      </details>
+      <details>
+        <summary>จบปริญญาตรีสาขาอื่นที่ไม่ใช่วิทยาศาสตร์สุขภาพ สมัครได้หรือไม่</summary>
+        <div class="ans">หลักสูตรเปิดรับผู้สำเร็จการศึกษาระดับปริญญาตรีหรือเทียบเท่าจากสถาบันที่คณะกรรมการมาตรฐานการอุดมศึกษารับรอง โดยกำหนดเกณฑ์คะแนนเฉลี่ยสะสมเป็นหลัก หากคะแนนไม่ถึงเกณฑ์ คณะกรรมการบริหารหลักสูตรสามารถพิจารณาให้ความเห็นชอบเป็นรายกรณีได้ แนะนำให้ติดต่อสอบถามหลักสูตรโดยตรงก่อนสมัคร</div>
+      </details>
+      <details>
+        <summary>เลือกแบบ ก1 หรือ ก2 ดี</summary>
+        <div class="ans">แบบ ก1 ทำเฉพาะวิทยานิพนธ์ 36 หน่วยกิต ต้องมีคะแนนเฉลี่ยสะสมไม่น้อยกว่า 3.25 เหมาะกับผู้ที่มีพื้นฐานวิจัยและโจทย์วิจัยชัดเจนแล้ว ส่วนแบบ ก2 เรียนรายวิชา 24 หน่วยกิตควบวิทยานิพนธ์ 12 หน่วยกิต เกณฑ์คะแนนเฉลี่ยสะสม 2.50 เหมาะกับผู้ที่ต้องการปูพื้นฐานระเบียบวิธีวิจัย ชีวสถิติ และระบาดวิทยาก่อน</div>
+      </details>
+      <details>
+        <summary>สำเร็จการศึกษาต้องตีพิมพ์ผลงานหรือไม่</summary>
+        <div class="ans">ต้องตีพิมพ์ทั้งสองแบบ ผลงานวิทยานิพนธ์หรือส่วนหนึ่งของวิทยานิพนธ์ต้องได้รับการตีพิมพ์หรือตอบรับให้ตีพิมพ์ และสามารถสืบค้นได้ตามที่มหาวิทยาลัยกำหนด นอกจากนี้ยังต้องสอบผ่านการสอบวัดความรู้ภาษาที่ไม่ใช่ภาษาประจำชาติ และมีผลสอบทักษะภาษาอังกฤษกับทักษะเทคโนโลยีดิจิทัลก่อนสำเร็จการศึกษา</div>
+      </details>
+      <details>
+        <summary>ใช้โปรแกรมอะไรในการวิเคราะห์ข้อมูล</summary>
+        <div class="ans">หลักสูตรสนับสนุนการใช้ open-source tools สำหรับการวิเคราะห์ข้อมูลขั้นสูง โดยมีรายวิชาชีวสถิติประยุกต์ ชีวสถิติขั้นสูง และวิทยาการข้อมูลด้านสุขภาพประชากร ที่ครอบคลุมการวิเคราะห์ข้อมูลตั้งแต่พื้นฐานจนถึงระดับสูง รวมถึงส่งเสริมการใช้ AI เป็นเครื่องมือช่วยงานวิจัย</div>
+      </details>
+      <details>
+        <summary>เรียนจบใช้เวลากี่ปี</summary>
+        <div class="ans">แผนการศึกษามาตรฐานคือ 2 ปี (4 ภาคการศึกษา) ทั้งแบบ ก1 และ ก2 จัดการศึกษาระบบทวิภาค ภาคต้นเดือนมิถุนายนถึงตุลาคม ภาคปลายเดือนพฤศจิกายนถึงมีนาคม ไม่มีภาคฤดูร้อน ระยะเวลาการศึกษาสูงสุดเป็นไปตามข้อบังคับมหาวิทยาลัยมหาสารคาม ว่าด้วยการศึกษาระดับบัณฑิตศึกษา พ.ศ. 2566</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ ติดต่อ ══════════ -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">ติดต่อหลักสูตร</div>
+    <h2 class="sect-h">สนใจสมัคร หรือมีคำถาม</h2>
+    <p class="sect-lead">ติดต่อสอบถามรายละเอียดหลักสูตร การรับสมัคร และการเตรียมแนวคิดการวิจัยได้โดยตรง</p>
+
+    <div class="ccols">
+      <div>
+        <!-- ═══ แก้ข้อมูลติดต่อจริงตรงนี้ ═══ -->
+        <div class="cline"><b>ที่อยู่</b><span>หลักสูตร วท.ม. วิทยาการวิจัยและเวชศาสตร์ชุมชน<br>คณะแพทยศาสตร์ มหาวิทยาลัยมหาสารคาม<br>ต.ตลาด อ.เมือง จ.มหาสารคาม 44000</span></div>
+        <div class="cline"><b>โทรศัพท์</b><span><a href="tel:+6643021021">0-4302-1021</a> (เปลี่ยนเป็นเบอร์จริง)</span></div>
+        <div class="cline"><b>อีเมล</b><span><a href="mailto:program@msu.ac.th">program@msu.ac.th</a> (เปลี่ยนเป็นอีเมลจริง)</span></div>
+        <div class="cline"><b>เว็บคณะ</b><span><a href="https://med.msu.ac.th" target="_blank" rel="noopener">med.msu.ac.th</a></span></div>
+      </div>
+      <div>
+        <p style="color:#B8C9BF;font-size:15.5px;margin-bottom:26px">ดาวน์โหลดเอกสารหลักสูตรฉบับเต็ม หรือกรอกแบบฟอร์มแสดงความสนใจเพื่อให้เจ้าหน้าที่ติดต่อกลับ</p>
+        <div style="display:flex;gap:13px;flex-wrap:wrap">
+          <!-- แทน # ด้วยลิงก์ Google Form และไฟล์ PDF ของท่าน -->
+          <a class="btn btn-fill" href="#">แสดงความสนใจสมัคร</a>
+          <a class="btn btn-line" href="#">ดาวน์โหลดรายละเอียดหลักสูตร</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> คณะแพทยศาสตร์ มหาวิทยาลัยมหาสารคาม</span>
+    <span>ข้อมูลจาก มคอ.2 หลักสูตรปรับปรุง พ.ศ. 2570 (ฉบับร่าง 2 ส.ค. 2569)</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  document.getElementById("yr").textContent = new Date().getFullYear() + 543;
+
+  /* ── เมนูมือถือ ── */
+  var burger = document.getElementById("burger"), nav = document.getElementById("nav");
+  function fitNav(){ nav.hidden = window.innerWidth <= 820 && burger.getAttribute("aria-expanded") !== "true"; }
+  burger.addEventListener("click", function(){
+    var open = burger.getAttribute("aria-expanded") === "true";
+    burger.setAttribute("aria-expanded", String(!open));
+    fitNav();
+  });
+  nav.addEventListener("click", function(e){
+    if (e.target.tagName === "A" && window.innerWidth <= 820){
+      burger.setAttribute("aria-expanded","false"); fitNav();
+    }
+  });
+  window.addEventListener("resize", fitNav);
+  fitNav();
+
+  /* ── ข้อมูลแผนการเรียน ── */
+  var DATA = {
+    k1: {
+      ledger: [{n:36, cls:"thesis", label:"วิทยานิพนธ์", cr:"36 หน่วยกิต"}],
+      terms: [
+        {t:"ปีที่ 1 ภาคต้น",  cr:"6 นก.",  items:[["1511 001","วิทยานิพนธ์ · 6 หน่วยกิต"]]},
+        {t:"ปีที่ 1 ภาคปลาย", cr:"12 นก.", items:[["1511 001","วิทยานิพนธ์ · 12 หน่วยกิต"]]},
+        {t:"ปีที่ 2 ภาคต้น",  cr:"12 นก.", items:[["1511 001","วิทยานิพนธ์ · 12 หน่วยกิต"]]},
+        {t:"ปีที่ 2 ภาคปลาย", cr:"6 นก.",  items:[["1511 001","วิทยานิพนธ์ · 6 หน่วยกิต"]]}
+      ]
+    },
+    k2: {
+      ledger: [
+        {n:18, cls:"core",   label:"วิชาแกน (บังคับ)",  cr:"18 หน่วยกิต"},
+        {n:6,  cls:"elec",   label:"วิชาเฉพาะ (เลือก)", cr:"6 หน่วยกิต"},
+        {n:12, cls:"thesis", label:"วิทยานิพนธ์",       cr:"12 หน่วยกิต"}
+      ],
+      terms: [
+        {t:"ปีที่ 1 ภาคต้น", cr:"14 นก.", items:[
+          ["1511 101","วิทยาระเบียบวิธีวิจัยในงานวิจัยด้านสุขภาพ 3(3-0-6)"],
+          ["1511 102","ชีวสถิติประยุกต์ 3(2-2-5)"],
+          ["1511 103","วิทยาการระบาดประยุกต์ 3(3-0-6)"],
+          ["1511 104","เวชศาสตร์ครอบครัวและชุมชน 3(3-0-6)"],
+          ["1511 105","การวิพากษ์งานวิจัยด้านสุขภาพ 2(1-2-3)"]
+        ]},
+        {t:"ปีที่ 1 ภาคปลาย", cr:"9 นก.", items:[
+          ["1511 106","สัมมนาการพัฒนาโครงร่างการวิจัย 1(0-2-1)"],
+          ["1511 108","การฝึกปฏิบัติภาคสนามฯ 2(0-6-2)"],
+          ["1511 2xx / 3xx","วิชาเลือก ไม่น้อยกว่า 6 หน่วยกิต"]
+        ]},
+        {t:"ปีที่ 2 ภาคต้น", cr:"4 นก.", items:[
+          ["1511 107","สัมมนาความก้าวหน้าการวิจัย 1(0-2-1)"],
+          ["1511 002","วิทยานิพนธ์ · 3 หน่วยกิต"]
+        ]},
+        {t:"ปีที่ 2 ภาคปลาย", cr:"9 นก.", items:[
+          ["1511 002","วิทยานิพนธ์ · 9 หน่วยกิต"]
+        ]}
+      ]
+    }
+  };
+
+  var ticks  = document.getElementById("ticks"),
+      legend = document.getElementById("legend"),
+      terms  = document.getElementById("terms"),
+      COLOR  = {core:"var(--forest)", elec:"var(--moss)", thesis:"var(--gold)"};
+
+  function render(plan){
+    var d = DATA[plan];
+
+    /* แผงนับหน่วยกิต */
+    ticks.innerHTML = "";
+    d.ledger.forEach(function(seg){
+      for (var i = 0; i < seg.n; i++){
+        var el = document.createElement("div");
+        el.className = "tick " + seg.cls;
+        ticks.appendChild(el);
+      }
+    });
+    legend.innerHTML = d.ledger.map(function(s){
+      return '<span><i class="chip" style="background:' + COLOR[s.cls] + '"></i>' +
+             s.label + ' <b>' + s.cr + '</b></span>';
+    }).join("");
+
+    /* แผนการศึกษา */
+    terms.innerHTML = d.terms.map(function(t){
+      return '<div class="term"><div class="term-h"><b>' + t.t + '</b><span>' + t.cr + '</span></div><ul>' +
+        t.items.map(function(it){
+          return '<li><code>' + it[0] + '</code>' + it[1] + '</li>';
+        }).join("") + '</ul></div>';
+    }).join("");
+
+    document.querySelectorAll(".toggle button[data-plan]").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b.dataset.plan === plan));
+    });
+  }
+
+  document.querySelectorAll(".toggle button[data-plan]").forEach(function(b){
+    b.addEventListener("click", function(){ render(b.dataset.plan); });
+  });
+  render("k2");
+
+  /* ── แท็บรายวิชา ── */
+  document.querySelectorAll('.tabs button[data-tab]').forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll('.tabs button[data-tab]').forEach(function(b){
+        var on = b === btn;
+        b.setAttribute("aria-selected", String(on));
+        document.getElementById("pane-" + b.dataset.tab).hidden = !on;
+      });
+    });
+  });
+
+  /* ── เผยเนื้อหาเมื่อเลื่อนถึง ── */
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {rootMargin:"0px 0px -12% 0px"});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
